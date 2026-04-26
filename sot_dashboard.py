@@ -8,7 +8,6 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 def run_script(script_name):
     script_path = os.path.join(BASE_DIR, script_name)
     try:
-        # Opens each tool in its own terminal window
         subprocess.Popen(f"start cmd /k python {script_path}", shell=True)
     except Exception as e:
         messagebox.showerror("Error", f"Could not launch {script_name}: {e}")
